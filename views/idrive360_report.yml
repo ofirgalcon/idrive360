@@ -1,0 +1,10 @@
+i18n_title: idrive360.report_title
+
+row1:
+    idrive360_installed: {  }
+    idrive360_last_backup_age: {  }
+    idrive360_fda_granted: {  }
+
+row2:
+    idrive360_version_graph: {  }
+

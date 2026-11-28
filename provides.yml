@@ -1,0 +1,24 @@
+icon: fa-box-archive
+client_tabs:
+    idrive360:
+        view: idrive360_tab
+        i18n: idrive360.title
+        badge: idrive360-cnt
+listings:
+    idrive360:
+        view: idrive360_listing
+        i18n: idrive360.title
+widgets:
+    idrive360_installed:
+        view: idrive360_installed_widget
+    idrive360_last_backup_age:
+        view: idrive360_last_backup_age_widget
+    idrive360_fda_granted:
+        view: idrive360_fda_granted_widget
+    idrive360_version_graph:
+        view: idrive360_version_graph_widget
+reports:
+    idrive360:
+        view: idrive360_report
+        i18n: idrive360.report_title
+

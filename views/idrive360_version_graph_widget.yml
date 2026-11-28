@@ -1,0 +1,11 @@
+type: bargraph
+widget_id: idrive360-version-graph-widget
+api_url: /module/idrive360/get_version_stats
+i18n_title: idrive360.widget_version_title
+i18n_tooltip: idrive360.widget_version_tooltip
+icon: fa-sitemap
+listing_link: /show/listing/idrive360/idrive360
+search_component: e.data.label
+quote_search: true
+margin: { left: 120 }
+

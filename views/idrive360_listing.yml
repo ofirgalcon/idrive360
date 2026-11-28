@@ -1,0 +1,21 @@
+i18n_title: idrive360.title
+js_link: module/idrive360/js/idrive360
+not_null_column: idrive360.installed
+table:
+    - column: machine.computer_name
+      i18n_header: listing.computername
+      formatter: clientDetail
+      tab_link: idrive360
+    - column: reportdata.serial_number
+      i18n_header: serial
+    - {i18n_header: username, column: reportdata.long_username}
+    - {i18n_header: idrive360.installed, column: idrive360.installed, formatter: binaryYesNo, filter: idrive360InstalledFilter}
+    - {i18n_header: idrive360.idrive360_version, column: idrive360.idrive360_version}
+    - {i18n_header: idrive360.idrivedaemon_version, column: idrive360.idrivedaemon_version}
+    - {i18n_header: idrive360.last_backup_success_epoch, column: idrive360.last_backup_success_epoch, formatter: formatIDrive360LastBackupAge, filter: idrive360LastBackupAgeFilter}
+    - {i18n_header: idrive360.backup_fail_count, column: idrive360.backup_fail_count}
+    - {i18n_header: idrive360.last_backup_fail_epoch, column: idrive360.last_backup_fail_epoch, formatter: timestampToMoment}
+    - {i18n_header: idrive360.fda_granted_for_daemon, column: idrive360.fda_granted_for_daemon, formatter: binaryYesNo, filter: idrive360FdaGrantedFilter}
+    - {i18n_header: idrive360.idrive_logs_size_bytes, column: idrive360.idrive_logs_size_bytes, formatter: formatIDrive360LogsSize}
+    - {i18n_header: idrive360.collected_at, column: idrive360.collected_at, formatter: timestampToMoment}
+

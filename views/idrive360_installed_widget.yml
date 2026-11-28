@@ -1,0 +1,17 @@
+type: button
+widget_id: idrive360-installed-widget
+api_url: /module/idrive360/get_installed_stats
+i18n_title: idrive360.widget_installed_title
+i18n_tooltip: "IDrive360 installation status"
+icon: fa-box-archive
+listing_link: /show/listing/idrive360/idrive360
+buttons:
+  - label: not_installed
+    i18n_label: idrive360.not_installed
+    class: btn-danger
+    search_component: idrive360_not_installed
+  - label: installed
+    i18n_label: idrive360.installed
+    class: btn-success
+    search_component: idrive360_installed
+

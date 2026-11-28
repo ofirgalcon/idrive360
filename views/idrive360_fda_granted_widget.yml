@@ -1,0 +1,17 @@
+type: button
+widget_id: idrive360-fda-granted-widget
+api_url: /module/idrive360/get_fda_granted_stats
+i18n_title: idrive360.widget_fda_granted_title
+i18n_tooltip: idrive360.widget_fda_granted_tooltip
+icon: fa-shield
+listing_link: /show/listing/idrive360/idrive360
+buttons:
+  - label: fda_not_granted
+    i18n_label: idrive360.widget_fda_not_granted
+    class: btn-danger
+    search_component: idrive360_fda_not_granted
+  - label: fda_granted
+    i18n_label: idrive360.widget_fda_granted
+    class: btn-success
+    search_component: idrive360_fda_granted
+
